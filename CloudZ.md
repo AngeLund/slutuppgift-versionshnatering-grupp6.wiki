@@ -9,12 +9,6 @@ Maria = JAVASCRIPT (leader) <br>
 Angelica = UI DESIGNER/CSS <br>
 
 
-## Contributers: <br>
-
-
-
-Mockup:<br>
-Wireframe: <br>
 
  
 
