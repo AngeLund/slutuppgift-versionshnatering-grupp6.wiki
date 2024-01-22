@@ -3,18 +3,18 @@ _The project is a messageboard with diffrent feutures made by our team. And cont
 "We wanted to try someting new design and come up with the idea for a splitted screen pleas enjoy"
 
 
-## Team:
-Luna = HTML/CSS
-Maria = JAVASCRIPT (leader)
-Angelica = UI DESIGNER/CSS
+## Team: <br>
+Luna = HTML/CSS <br>
+Maria = JAVASCRIPT (leader) <br>
+Angelica = UI DESIGNER/CSS <br>
 
 
-## Contributers:
+## Contributers: <br>
 
 
 
-Mockup: 
-Wireframe: 
+Mockup:<br>
+Wireframe: <br>
 
  
 
